@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+
+# private cost estimate: kept on the owner's machine only, never published
+src/private/

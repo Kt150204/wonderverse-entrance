@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>The Wonderverse</title>
+    <script>
+      // GitHub Pages serves this for any unknown address: send it to the one shared link (…/<site>/?design).
+      var seg = location.pathname.split('/').filter(Boolean)[0]
+      var base = location.hostname.endsWith('github.io') && seg ? '/' + seg + '/' : '/'
+      location.replace(base + '?design')
+    </script>
+  </head>
+  <body></body>
+</html>
